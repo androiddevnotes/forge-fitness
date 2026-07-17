@@ -1,2 +1,2 @@
-# forge-fitness
-Premium fitness studio website
+# FORGE Fitness
+Premium fitness studio website.
